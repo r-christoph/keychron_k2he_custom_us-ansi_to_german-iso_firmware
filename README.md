@@ -1,9 +1,14 @@
-# keychron_k2he_custom_us-ansi_to_german-iso
-QMK firmware for the Keychron K2 HE (ANSI): every key types its printed US legend on computers set to German QWERTZ. Works on Windows, Linux and macOS with no software. Umlauts, ß, € § ° µ via Right Alt/Cmd, inspired by EurKEY-style.
+# keychron_k2he_custom_us-ansi_to_german-iso - Custom Keychron K2 HE Firmware
 
-DISCLAIMER: 
-Everything was built with Claude Opus 5.5. 
-USE AT YOUR OWN RISK.
+> **⚠️ ARCHIVED / UNMAINTAINED - USE AT YOUR OWN RISK**
+> 
+> This firmware was entirely generated with Claude Opus 5.5 for personal use on a Keychron K2 HE. 
+> * **NO SUPPORT:** I do not write keyboard firmware and will not fix bugs, answer questions, or review pull requests.
+> * **NO LIABILITY:** Flashing custom firmware can brick your keyboard. Use this entirely at your own risk.
+
+QMK firmware for the Keychron K2 HE (ANSI): every key types its printed US legend on computers set to German QWERTZ. Works on Windows, Linux and macOS with no software. Umlauts, ß, € § ° µ (plus ² ³ on Windows) via Right Alt/Cmd, inspired by EurKEY-style.
+
+Built on top of Keychron's [QMK firmware fork](https://github.com/Keychron/qmk_firmware) (GPL-2.0).
 
 # usde: US keyboard, German computer
 
